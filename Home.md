@@ -1,5 +1,7 @@
 Welcome to the lands wiki!
 
+http://gamedev.stackexchange.com/questions/31241/random-map-generation?lq=1
+
 = Name generator =
 
 The JaNaG - Java Name Generator Open Source Project on Ohloh
