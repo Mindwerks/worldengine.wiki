@@ -1,4 +1,4 @@
-_Thanks to Ryan to providing these instructions, which I copied from [reddit](http://www.reddit.com/r/worldbuilding/comments/2m7e9d/lands_a_plate_tectonics_based_world_generator/)
+_Thanks to Ryan to providing these instructions, which I copied from [reddit](http://www.reddit.com/r/worldbuilding/comments/2m7e9d/lands_a_plate_tectonics_based_world_generator/)_
 
 1. Install Python 2.7 with the installer from this link: https://www.python.org/ftp/python/2.7/python-2.7.msi
 2. With Python installed, open the following link, right click the screen, and save as: https://bootstrap.pypa.io/get-pip.py
