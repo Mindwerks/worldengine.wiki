@@ -30,4 +30,8 @@ python -m pip install -r requirements2.txt
 
 Note that a compiled version of PyPlatec should be available so no C/C++ compilation should happen.
 
+Now let's install pyinstaller
 
+```bash
+python -m pip install pyinstaller
+```
