@@ -33,5 +33,8 @@ Note that a compiled version of PyPlatec should be available so no C/C++ compila
 Now let's install pyinstaller
 
 ```bash
+python -m pip install -U pip
+python -m pip install -U setuptools
 python -m pip install pyinstaller
 ```
+
