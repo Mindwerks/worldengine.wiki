@@ -4,4 +4,10 @@ _to be written_
 
 ## Roadmap
 
-_to be written_
+### 0.5 
+
+* having binary windows versions
+
+### 0.6
+
+* GUI
