@@ -12,6 +12,8 @@ _to be written_
 ### 0.6
 
 * Improving GUI
+ * Supporting export
+ * Supporting import of various aspects (so user can change humidity in Paint/Gimp)
 * Improving Windows experience (better deployment)
 
 ### 0.7
