@@ -7,12 +7,19 @@ _to be written_
 ### 0.5 
 
 * having binary windows versions
+* Initial GUI
 
 ### 0.6
 
-* GUI
+* Improving GUI
+* Improving Windows experience (better deployment)
 
-### Trouble shooting
+### 0.7
+
+* Review all the generation process
+* Focus on performance
+
+## Trouble shooting
  * If you get an error similar to the one below:
 ```
 $ python lands/generator.py -h
