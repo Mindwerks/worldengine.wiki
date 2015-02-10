@@ -11,13 +11,14 @@ _to be written_
 
 ### 0.6
 
+* [Enrich plate tectonics simulation](https://github.com/ftomassetti/lands/wiki/Extracting-more-data-from-plate-tectonics) (generating also metals)
 * Improving GUI
  * Supporting export
  * Supporting import of various aspects (so user can change humidity in Paint/Gimp)
-* Improving Windows experience (better deployment)
 
 ### 0.7
 
+* Improving Windows experience (better deployment)
 * Review all the generation process
 * Focus on performance
 
