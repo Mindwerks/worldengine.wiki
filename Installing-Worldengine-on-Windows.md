@@ -1,4 +1,5 @@
 _Original Instructions can still be found at reddit, updated process can be found below.  -Ryan
+
 "Thanks to Ryan to providing these instructions, which I copied from [reddit](http://www.reddit.com/r/worldbuilding/comments/2m7e9d/lands_a_plate_tectonics_based_world_generator/)"
  
 1)	Install Python 2.7 with the installer from this link: https://www.python.org/downloads/release/python-279/
