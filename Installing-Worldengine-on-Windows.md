@@ -21,15 +21,21 @@ PyPlatec-1.3.1.post1-cp27-none…
 5)	In an open command prompt, please type “pip install wheel” and run it. When installation is complete, open a command prompt to wherever you downloaded the .whl files, and type [depending on if you’re 32bit or 64bit]:
 
 32bit: 
+
 pip install PyPlatec-1.3.1.post1-cp27-none-win32.whl 
+
 pip install numpy‑1.9.2+mkl‑cp27-none-win32.whl
+
 pip install noise‑1.2.2‑cp27‑none-win32.whl
 
 OR
 
 64bit: 
+
 pip install PyPlatec-1.3.1.post1-cp27-none-win_amd64.whl
+
 pip install numpy‑1.9.2+mkl‑cp27-none- win_amd64.whl
+
 pip install noise‑1.2.2‑cp27‑none-win_amd64.whl
 
 6)	Download the latest release from Worldengine's GitHub page and extract the zip to a location of your choosing. Copy the setup.py from the “windows_binaries” folder to the main folder, overriding the existing file.
