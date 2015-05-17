@@ -10,18 +10,23 @@ If you are using a 64bit windows installation, select the Windows x86-64 MSI ins
 If Windows gives you an error stating that python is not a recognized command, you need to add it to your path, as described here: http://stackoverflow.com/questions/6318156/adding-python-path-on-windows-7
 
 4)	PIP should be installed, and now we can install the required modules to run Worldengine. Thanks to the python .whl format, windows users can install modules without having to set up and run a compiler! For the following files, please download the x64 or x32 versions depending on which python version you installed earlier.
+
 From http://www.lfd.uci.edu/~gohlke/pythonlibs/ you will need the following files:
 numpy‑1.9.2+mkl‑cp27-none…
 noise‑1.2.2‑cp27‑none…
+
 From https://pypi.python.org/pypi/PyPlatec/1.3.1.post1
 PyPlatec-1.3.1.post1-cp27-none…
 
 5)	In an open command prompt, please type “pip install wheel” and run it. When installation is complete, open a command prompt to wherever you downloaded the .whl files, and type [depending on if you’re 32bit or 64bit]:
+
 32bit: 
 pip install PyPlatec-1.3.1.post1-cp27-none-win32.whl 
 pip install numpy‑1.9.2+mkl‑cp27-none-win32.whl
 pip install noise‑1.2.2‑cp27‑none-win32.whl
+
 OR
+
 64bit: 
 pip install PyPlatec-1.3.1.post1-cp27-none-win_amd64.whl
 pip install numpy‑1.9.2+mkl‑cp27-none- win_amd64.whl
