@@ -39,7 +39,7 @@ pip install numpy‑1.9.2+mkl‑cp27-none- win_amd64.whl
 
 pip install noise‑1.2.2‑cp27‑none-win_amd64.whl
 
-6)	Download the latest release from Worldengine's GitHub page and extract the zip to a location of your choosing. Copy the setup.py from the “windows_binaries” folder to the main folder, overriding the existing file.
+6)	Download the latest release from Worldengine's GitHub page and extract the zip to a location of your choosing.
 
 7)	Close your existing command prompts and open one last one in the location of the extracted zip file. Type “python setup.py” into the command prompt, and wait for the process to finish.
 
