@@ -71,3 +71,5 @@ worldengine world -v -n testworld -s 9 -x 128 -y 128 -q 9
 I just realized that I installed PyInstaller, but in the end, didn't wind up using it for anything -- oh well. :)
 
 As always, YMMV.
+
+The diff you need to make it works with Python 3: https://gist.github.com/stendhal9/90db5178e0c892965a83
