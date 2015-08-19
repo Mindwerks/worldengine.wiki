@@ -4,23 +4,7 @@ _to be written_
 
 ## Roadmap
 
-### 0.5 
-
-* having binary windows versions
-* Initial GUI
-
-### 0.6
-
-* [Enrich plate tectonics simulation](https://github.com/ftomassetti/lands/wiki/Extracting-more-data-from-plate-tectonics) (generating also metals)
-* Improving GUI
- * Supporting export
- * Supporting import of various aspects (so user can change humidity in Paint/Gimp)
-
-### 0.7
-
-* Improving Windows experience (better deployment)
-* Review all the generation process
-* Focus on performance
+To be updated
 
 ## Trouble shooting
  * If you get an error similar to the one below:
