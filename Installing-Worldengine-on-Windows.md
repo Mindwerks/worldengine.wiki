@@ -5,7 +5,7 @@ _Original Instructions can still be found at reddit, updated process can be foun
 1)	Install Python 2.7 with the installer from this link: https://www.python.org/downloads/release/python-279/
 If you are using a 64bit windows installation, select the Windows x86-64 MSI installer near the bottom of the page. If you are running a 32bit version of windows or are unsure what version you are running, select the Windows x86 MSI installer.
 
-2)	With Python installed, right click the following link: [https://bootstrap.pypa.io/get-pip.py] and select the “save link as” option to download the file.
+2)	With Python installed, right click the following link: \[https://bootstrap.pypa.io/get-pip.py\] and select the “save link as” option to download the file.
 
 3)	Now to test your Python installation: Open Windows Explorer to the location of your downloaded “get-pip.py” file and type into the address bar: "cmd" This will open a new command prompt at that location. With the prompt open, type: "python get-pip.py" 
 If Windows gives you an error stating that python is not a recognized command, you need to add it to your path, as described here: http://stackoverflow.com/questions/6318156/adding-python-path-on-windows-7
